@@ -1,3 +1,4 @@
+// Çok dilli sözlük ve çeviri uygulaması
 using System;
 using System.Collections.Generic;
 using System.Windows.Forms;
